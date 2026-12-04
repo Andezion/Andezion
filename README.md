@@ -1,6 +1,6 @@
 
 <!-- MOSAIC:START -->
-![profile mosaic](./stuff/profile-mosaic.svg?v=1796061386)
+![profile mosaic](./stuff/profile-mosaic.svg?v=1796376437)
 
-<sub>Last updated: 2026-11-30 17:56 UTC</sub>
+<sub>Last updated: 2026-12-04 09:27 UTC</sub>
 <!-- MOSAIC:END -->
